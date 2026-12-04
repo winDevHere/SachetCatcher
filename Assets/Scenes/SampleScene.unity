@@ -268,7 +268,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 40443693425ddde46b3d9afebe29e93e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemSpawner
-  itemPrefab: {fileID: 7422072039544901739, guid: 08b3109d986c8274e82da0a165fae982, type: 3}
+  items:
+  - prefab: {fileID: 7422072039544901739, guid: 08b3109d986c8274e82da0a165fae982, type: 3}
+    weight: 70
+  - prefab: {fileID: 5838960037447750488, guid: 0be47db642128514ca1551a9a514e919, type: 3}
+    weight: 10
+  - prefab: {fileID: 4917615196122977894, guid: 10510c6a581638e4594895dd4e193d75, type: 3}
+    weight: 20
   spawnInterval: 1.5
   minInterval: 0.4
   fallSpeed: 3
