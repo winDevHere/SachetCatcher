@@ -21,7 +21,7 @@ public class FallingItem : MonoBehaviour
     {
         if (transform.position.y < bottomY)
         {
-            Debug.Log("Missed!");
+            GameManager.Instance.LoseLife();    Debug.Log("Missed!");
             Destroy(gameObject);
         }
     }
@@ -30,7 +30,7 @@ public class FallingItem : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
-            Debug.Log("Caught! +" + points);
+            GameManager.Instance.AddScore(points);       Debug.Log("Caught! +" + points);
             Destroy(gameObject);
         }
     }
